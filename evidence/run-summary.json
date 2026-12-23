@@ -1,0 +1,11 @@
+{
+ "harness_executed": true,
+ "toolMode": "confirm",
+ "contextWindow": 16384,
+ "model": "spark-x2.6-1.7b",
+ "rows": 12,
+ "exact_match": "9/12",
+ "needs_human": 2,
+ "total_seconds_client": 4509.4,
+ "note": "12 conversations in SparkACEHarness web UI API, final text part parsed; reasoning saved separately; client 600s deadline hit on T-008/T-009/T-011, completed text refreshed from stored conversations"
+}

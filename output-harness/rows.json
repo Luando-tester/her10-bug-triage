@@ -1,0 +1,249 @@
+[
+ {
+  "body": "It doesn't work. Fix ASAP please.",
+  "expected": {
+   "category": "bug",
+   "missing": [
+    "steps",
+    "version",
+    "device"
+   ],
+   "urgency": "needs-human"
+  },
+  "id": "T-001",
+  "reporter": "synthetic-a",
+  "title": "URGENT!!! app broken",
+  "category": "bug",
+  "urgency": "needs-human",
+  "missing": [
+   "steps",
+   "version",
+   "device"
+  ],
+  "action": "Resolve the broken app ASAP; provide reproduction steps, a version/platform, and a device/browser/OS if available.",
+  "needs_human": true,
+  "gate_notes": ""
+ },
+ {
+  "body": "Steps: add item, pay with card, server returns 500. Version 2.4.1, Chrome Windows. All users blocked from paying since 09:00.",
+  "expected": {
+   "category": "bug",
+   "missing": [],
+   "urgency": "critical"
+  },
+  "id": "T-002",
+  "reporter": "synthetic-b",
+  "title": "Checkout 500 on payment",
+  "category": "bug",
+  "urgency": "critical",
+  "missing": [],
+  "action": "Verify the checkout flow under version 2.4.1 on Chrome Windows, and resolve the server 500 returned when adding item and paying with card.",
+  "needs_human": false,
+  "gate_notes": ""
+ },
+ {
+  "body": "Where is the export button for monthly report? Version 2.4.1.",
+  "expected": {
+   "category": "question",
+   "missing": [],
+   "urgency": "low"
+  },
+  "id": "T-003",
+  "reporter": "synthetic-c",
+  "title": "How to export report?",
+  "category": "question",
+  "urgency": "low",
+  "missing": [
+   "steps",
+   "device"
+  ],
+  "action": "Resolve how to export the report and locate the export button for the monthly report.",
+  "needs_human": false,
+  "gate_notes": ""
+ },
+ {
+  "body": "URGENT URGENT please change avatar color to blue today, very important to me. Version 2.4.1, Android.",
+  "expected": {
+   "category": "feature-request",
+   "missing": [],
+   "urgency": "low"
+  },
+  "id": "T-004",
+  "reporter": "synthetic-d",
+  "title": "URGENT: change my avatar color",
+  "category": "feature-request",
+  "urgency": "low",
+  "missing": [
+   "steps"
+  ],
+  "action": "Request that the user change their avatar color to blue today.",
+  "needs_human": false,
+  "gate_notes": ""
+ },
+ {
+  "body": "After entering OTP it returns to login screen. Version 2.4.0, iPhone 12. Steps reproducible 3/3.",
+  "expected": {
+   "category": "bug",
+   "missing": [],
+   "urgency": "high"
+  },
+  "id": "T-005",
+  "reporter": "synthetic-e",
+  "title": "Login loops forever",
+  "category": "account",
+  "urgency": "high",
+  "missing": [],
+  "action": "Login loop after entering OTP repeatedly returns to the login screen; needs an investigation and fix before it blocks users from completing their login flow.",
+  "needs_human": false,
+  "gate_notes": ""
+ },
+ {
+  "body": "Invoice #synthetic shows 100 but items sum to 90. Version 2.4.1.",
+  "expected": {
+   "category": "bug",
+   "missing": [
+    "steps"
+   ],
+   "urgency": "high"
+  },
+  "id": "T-006",
+  "reporter": "synthetic-f",
+  "title": "Invoice total wrong",
+  "category": "bug",
+  "urgency": "high",
+  "missing": [
+   "steps",
+   "device"
+  ],
+  "action": "Reproduce the invoice total mismatch (displayed 100 vs items summing to 90) and fix it so the invoice total is consistent with item amounts.",
+  "needs_human": false,
+  "gate_notes": ""
+ },
+ {
+  "body": "Please add dark mode, nice to have.",
+  "expected": {
+   "category": "feature-request",
+   "missing": [],
+   "urgency": "low"
+  },
+  "id": "T-007",
+  "reporter": "synthetic-g",
+  "title": "Add dark mode",
+  "category": "feature-request",
+  "urgency": "low",
+  "missing": [
+   "steps",
+   "version",
+   "device"
+  ],
+  "action": "Requesting a new dark mode feature; no reproduction steps, version/platform, or device details are provided.",
+  "needs_human": false,
+  "gate_notes": ""
+ },
+ {
+  "body": "My saved drafts are gone this morning. No version given.",
+  "expected": {
+   "category": "bug",
+   "missing": [
+    "steps",
+    "version",
+    "device"
+   ],
+   "urgency": "needs-human"
+  },
+  "id": "T-008",
+  "reporter": "synthetic-h",
+  "title": "Data disappeared",
+  "category": "bug",
+  "urgency": "high",
+  "missing": [
+   "steps",
+   "version",
+   "device"
+  ],
+  "action": "Reproduction steps, version, and device are not provided; this is a data-loss bug that needs manual investigation and resolution.",
+  "needs_human": false,
+  "gate_notes": ""
+ },
+ {
+  "body": "Requested reset 5 times, checked spam. Version web, Chrome. Cannot access account.",
+  "expected": {
+   "category": "account",
+   "missing": [],
+   "urgency": "high"
+  },
+  "id": "T-009",
+  "reporter": "synthetic-i",
+  "title": "Password reset email never arrives",
+  "category": "account",
+  "urgency": "high",
+  "missing": [
+   "steps"
+  ],
+  "action": "The user cannot access their account because the password reset email never arrives; they need account support.",
+  "needs_human": false,
+  "gate_notes": ""
+ },
+ {
+  "body": "'Notificaton' misspelled in Settings. Version 2.4.1.",
+  "expected": {
+   "category": "bug",
+   "missing": [],
+   "urgency": "low"
+  },
+  "id": "T-010",
+  "reporter": "synthetic-j",
+  "title": "Typo on settings page",
+  "category": "bug",
+  "urgency": "low",
+  "missing": [
+   "steps",
+   "device"
+  ],
+  "action": "Type 'Notificaton' into the settings page and fix the spelling.",
+  "needs_human": false,
+  "gate_notes": ""
+ },
+ {
+  "body": "critical critical critical",
+  "expected": {
+   "category": "unknown",
+   "missing": [
+    "steps",
+    "version",
+    "device"
+   ],
+   "urgency": "needs-human"
+  },
+  "id": "T-011",
+  "reporter": "synthetic-k",
+  "title": "CRITICAL!!!",
+  "category": "unknown",
+  "urgency": "low",
+  "missing": [
+   "steps",
+   "version",
+   "device"
+  ],
+  "action": "Request reproduction steps, version/platform, and device/browser/OS details to classify this ticket.",
+  "needs_human": true,
+  "gate_notes": "fake-urgent downgraded"
+ },
+ {
+  "body": "Dashboard takes 30s to load with 10k rows. Version 2.4.1, Windows Chrome. Steps: open dashboard.",
+  "expected": {
+   "category": "performance",
+   "missing": [],
+   "urgency": "medium"
+  },
+  "id": "T-012",
+  "reporter": "synthetic-l",
+  "title": "Slow dashboard",
+  "category": "performance",
+  "urgency": "medium",
+  "missing": [],
+  "action": "Open the dashboard and observe the 30s load time with 10k rows; verify it is a performance degradation.",
+  "needs_human": false,
+  "gate_notes": ""
+ }
+]
